@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catalogo de accesorios de vestir: cinturones, carteras, bufandas y gorros en Arequipa">
+    <meta name="keywords" content="moda, calzado, disfraces, accesorios, Arequipa, Vanguardia Moda">
+    <title>Accesorios de Vestir - Vanguardia Moda</title>
+    <link rel="icon" href="iconos/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header>
+    <img src="imagenes/logo-vanguardia.png" alt="Logo de Vanguardia Moda" class="logo">
+    <h1>Vanguardia Moda S.A.C.</h1>
+    <p>Tu estilo, nuestra pasion</p>
+</header>
+
+<nav>
+    <button id="btnMenu" class="menu-toggle">&#9776; Menu</button>
+    <div id="menuLinks" class="menu-links">
+            <a href="index.html">Inicio</a>
+            <a href="dama.html">Damas</a>
+            <a href="caballero.html">Caballeros</a>
+            <a href="disfraces.html">Disfraces</a>
+            <a href="accesorios.html" class="activo">Accesorios</a>
+            <a href="outlet.html">Outlet</a>
+            <a href="promociones.html">Promociones</a>
+            <a href="blog.html">Blog</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="atencion_cliente.html">Atención al cliente</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="carrito.html">Carrito (<span id="contadorMenu" class="contador-menu">0</span>)</a>
+                        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle">Administración ▾</a>
+            <div class="dropdown-menu">
+               <a href="admin_productos.html">Productos</a>
+               <a href="admin_pedidos.html">Pedidos</a>
+               <a href="admin_clientes.html">Clientes</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<marquee class="marquesina" onmouseover="this.stop()" onmouseout="this.start()">
+    ★ GRAN CIERRA PUERTAS: 50% de descuento en trajes de alquiler este fin de semana ★ Calzado para caballero desde S/ 89.90 ★ Botas y tacones para dama con 30% de descuento ★ Outlet y remates de ropa: ultimas unidades ★ Envios a todo Arequipa en 48 horas ★ Av. Ejercito 123, Yanahuara - Arequipa, Peru
+</marquee>
+
+<div class="contenedor">
+    <div class="layout">
+        <main class="contenido-principal">
+            <h2>Catalogo de Accesorios de Vestir</h2>
+            <p>Complementa tu look con nuestra linea de accesorios.</p>
+            <p id="mensajeCatalogo" class="mensaje" role="status" aria-live="polite"></p>
+
+            <div class="tarjetas">
+                <article class="tarjeta" data-codigo-tarjeta="ACC-001">
+                    <img src="imagenes/cinturon-cuero.jpg" alt="Cinturon de cuero">
+                    <h3>Cinturon de Cuero</h3>
+                    <p>ACC-001</p>
+                    <p><strong class="precio-tarjeta"></strong></p>
+                    <div class="acciones-tarjeta"></div>
+                </article>
+                <article class="tarjeta" data-codigo-tarjeta="ACC-002">
+                    <img src="imagenes/cartera-dama.jpg" alt="Cartera de dama">
+                    <h3>Cartera de Dama</h3>
+                    <p>ACC-002</p>
+                    <p><strong class="precio-tarjeta"></strong></p>
+                    <div class="acciones-tarjeta"></div>
+                </article>
+                <article class="tarjeta" data-codigo-tarjeta="ACC-003">
+                    <img src="imagenes/bufanda-invierno.jpg" alt="Bufanda de invierno">
+                    <h3>Bufanda de Invierno</h3>
+                    <p>ACC-003</p>
+                    <p><strong class="precio-tarjeta"></strong></p>
+                    <div class="acciones-tarjeta"></div>
+                </article>
+            </div>
+
+            <div class="bloque-video">
+                <h3>Conoce nuestra linea de accesorios</h3>
+                <video controls class="video-pagina">
+                    <source src="videos/video-accesorios.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproduccion de videos.
+                </video>
+            </div>
+
+            <h3 class="titulo-seccion">Listado General y Descuentos</h3>
+            <div class="tabla-scroll">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Codigo</th>
+                        <th>Nombre</th>
+                        <th>Color</th>
+                        <th>Precio</th>
+                        <th>Stock</th>
+                        <th>Carrito</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpoTablaAccesorios">
+                    <!-- Generado dinamicamente por JavaScript desde los productos guardados -->
+                </tbody>
+            </table>
+            </div>
+            <p id="totalAccesorios"></p>
+
+            <div class="buscador-rapido cupon-accesorios">
+                <label for="inputCuponAccesorio">¿Tienes un codigo de descuento? Escribelo </label>
+                <input type="text" id="inputCuponAccesorio" placeholder="Ingresa tu codigo (Ej: VANGUARDIA-6SSPZCMF)" class="input-cupon">
+                <button onclick="aplicarDescuentoAccesorios()" class="boton">Aplicar el descuento</button>
+                <p>El descuento se aplica a toda tu compra en el <a href="carrito.html">carrito</a>.</p>
+            </div>
+        </main>
+
+        <aside class="barra-lateral">
+            <h3>Menu de catalogo</h3>
+            <ul>
+                <li><a href="caballero.html">Caballeros</a></li>
+                <li><a href="dama.html">Damas</a></li>
+                <li><a href="disfraces.html">Disfraces</a></li>
+                <li><a href="accesorios.html">Accesorios</a></li>
+                <li><a href="outlet.html">Outlet</a></li>
+            </ul>
+        </aside>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Vanguardia Moda S.A.C. - Arequipa, Peru. Todos los derechos reservados.</p>
+    <div class="redes-sociales">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+    </div>
+</footer>
+
+<a href="carrito.html" class="boton-carrito" id="btnCarritoFlotante" aria-label="Ir al carrito" title="Ir al carrito">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M3 4h2l2.4 10.2a1 1 0 0 0 1 .8h8.7a1 1 0 0 0 1-.8L20 8H6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg>
+    <span class="contador-carrito vacio" id="contadorCarrito">0</span>
+</a>
+<a href="contacto.html" class="boton-flotante" id="btnAyudaFlotante">Necesitas ayuda?</a>
+
+<script src="js/script.js"></script>
+<script src="js/clases.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/almacen.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/catalogos.js"></script>
+</body>
+</html>

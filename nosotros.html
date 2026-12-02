@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce la historia, mision y vision de Vanguardia Moda S.A.C. y postula a los puestos disponibles en Arequipa">
+    <meta name="keywords" content="moda, calzado, disfraces, accesorios, Arequipa, Vanguardia Moda">
+    <title>Nosotros - Vanguardia Moda</title>
+    <link rel="icon" href="iconos/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header>
+    <img src="imagenes/logo-vanguardia.png" alt="Logo de Vanguardia Moda" class="logo">
+    <h1>Vanguardia Moda S.A.C.</h1>
+    <p>Tu estilo, nuestra pasion</p>
+</header>
+
+<nav>
+    <button id="btnMenu" class="menu-toggle">&#9776; Menu</button>
+    <div id="menuLinks" class="menu-links">
+            <a href="index.html">Inicio</a>
+            <a href="dama.html">Damas</a>
+            <a href="caballero.html">Caballeros</a>
+            <a href="disfraces.html">Disfraces</a>
+            <a href="accesorios.html">Accesorios</a>
+            <a href="outlet.html">Outlet</a>
+            <a href="promociones.html">Promociones</a>
+            <a href="blog.html">Blog</a>
+            <a href="nosotros.html" class="activo">Nosotros</a>
+            <a href="atencion_cliente.html">Atención al cliente</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="carrito.html">Carrito (<span id="contadorMenu" class="contador-menu">0</span>)</a>
+            
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle">Administración ▾</a>
+            <div class="dropdown-menu">
+               <a href="admin_productos.html">Productos</a>
+               <a href="admin_pedidos.html">Pedidos</a>
+               <a href="admin_clientes.html">Clientes</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<marquee class="marquesina" onmouseover="this.stop()" onmouseout="this.start()">
+    ★ GRAN CIERRA PUERTAS: 50% de descuento en trajes de alquiler este fin de semana ★ Calzado para caballero desde S/ 89.90 ★ Botas y tacones para dama con 30% de descuento ★ Outlet y remates de ropa: ultimas unidades ★ Envios a todo Arequipa en 48 horas ★ Av. Ejercito 123, Yanahuara - Arequipa, Peru
+</marquee>
+
+<div class="contenedor">
+    <div class="layout">
+        <main class="contenido-principal">
+            <h2>Sobre Nosotros</h2>
+            <p>En Vanguardia Moda S.A.C., nacimos con el proposito de ofrecer estilo, calidad y comodidad a las familias de Arequipa y de todo el Peru.</p>
+
+            <p id="datosNavegador" class="destacado"></p>
+
+            <section class="info-empresa">
+                <article>
+                    <h3>Nuestra Mision</h3>
+                    <p>Brindar a nuestros clientes una experiencia de compra excepcional ofreciendo calzado, moda y disfraces que se adapten a sus necesidades y superen sus expectativas en calidad y precio.</p>
+                </article>
+                <article>
+                    <h3>Nuestra Vision</h3>
+                    <p>Ser la empresa lider en el rubro textil y de calzado en la region sur del pais, reconocidos por nuestra innovacion, responsabilidad social y atencion al cliente.</p>
+                </article>
+            </section>
+
+            <div class="valores">
+                <h3>Nuestros Valores</h3>
+                <ul>
+                    <li><strong>Calidad:</strong> Productos duraderos y bien confeccionados.</li>
+                    <li><strong>Compromiso:</strong> Atencion 100% enfocada en el cliente.</li>
+                    <li><strong>Innovacion:</strong> Siempre al dia con las ultimas tendencias.</li>
+                </ul>
+            </div>
+
+            <hr>
+
+            <section id="trabaja">
+                <h2>Trabaja con Nosotros</h2>
+                <p>Estos son los puestos disponibles actualmente:</p>
+
+                <ul class="lista-puestos" id="listaPuestos"></ul>
+
+                <form action="#" method="post" onsubmit="return validarPostulacion(event)">
+                    <fieldset>
+                        <legend>Datos del Postulante</legend>
+                        <label for="nombrePostulante">Nombre completo:</label>
+                        <input type="text" id="nombrePostulante" required>
+
+                        <label for="correoPostulante">Correo electronico:</label>
+                        <input type="email" id="correoPostulante" required>
+
+                        <label for="puestoDeseado">Puesto al que postulas:</label>
+                        <select id="puestoDeseado">
+                            <option value="vendedor">Vendedor(a) de Tienda</option>
+                            <option value="cajero">Cajero(a)</option>
+                            <option value="community">Community Manager</option>
+                            <option value="almacen">Encargado(a) de Almacen</option>
+                        </select>
+
+                        <label for="experienciaAnios">Años de experiencia:</label>
+                        <input type="number" id="experienciaAnios" min="0" required>
+                    </fieldset>
+                    <button type="submit">Enviar Postulacion</button>
+                </form>
+            </section>
+        </main>
+
+        <aside class="barra-lateral">
+            <h3>Menu Corporativo</h3>
+            <ul>
+                <li><a href="nosotros.html">Nuestra Historia</a></li>
+                <li><a href="nosotros.html#trabaja">Trabaja con nosotros</a></li>
+            </ul>
+            <p>Responderemos a los postulantes seleccionados en un plazo de 5 dias habiles.</p>
+            <div class="destacado">
+                <h3>Contactanos</h3>
+                <p>Tienes dudas sobre compras al por mayor?</p>
+                <a href="contacto.html" class="boton boton-oferta">Escribenos</a>
+            </div>
+        </aside>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Vanguardia Moda S.A.C. - Arequipa, Peru. Todos los derechos reservados.</p>
+    <div class="redes-sociales">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+    </div>
+</footer>
+
+<a href="carrito.html" class="boton-carrito" id="btnCarritoFlotante" aria-label="Ir al carrito" title="Ir al carrito">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M3 4h2l2.4 10.2a1 1 0 0 0 1 .8h8.7a1 1 0 0 0 1-.8L20 8H6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg>
+    <span class="contador-carrito vacio" id="contadorCarrito">0</span>
+</a>
+<a href="contacto.html" class="boton-flotante" id="btnAyudaFlotante">Necesitas ayuda?</a>
+
+<script src="js/script.js"></script>
+<script src="js/almacen.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/nosotros.js"></script>
+</body>
+</html>

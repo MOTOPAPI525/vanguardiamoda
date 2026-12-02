@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vanguardia Moda S.A.C. - consejos de moda, calzado, disfraces y accesorios en Arequipa">
+    <meta name="keywords" content="moda, calzado, disfraces, accesorios, Arequipa, Vanguardia Moda">
+    <title>Blog - Vanguardia Moda</title>
+    <link rel="icon" href="iconos/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header>
+    <img src="imagenes/logo-vanguardia.png" alt="Logo de Vanguardia Moda" class="logo">
+    <h1>Vanguardia Moda S.A.C.</h1>
+    <p>Tu estilo, nuestra pasion</p>
+</header>
+
+<nav>
+    <button id="btnMenu" class="menu-toggle">&#9776; Menu</button>
+    <div id="menuLinks" class="menu-links">
+            <a href="index.html">Inicio</a>
+            <a href="dama.html">Damas</a>
+            <a href="caballero.html">Caballeros</a>
+            <a href="disfraces.html">Disfraces</a>
+            <a href="accesorios.html">Accesorios</a>
+            <a href="outlet.html">Outlet</a>
+            <a href="promociones.html">Promociones</a>
+            <a href="blog.html" class="activo">Blog</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="atencion_cliente.html">Atención al cliente</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="carrito.html">Carrito (<span id="contadorMenu" class="contador-menu">0</span>)</a>
+                        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle">Administración ▾</a>
+            <div class="dropdown-menu">
+               <a href="admin_productos.html">Productos</a>
+               <a href="admin_pedidos.html">Pedidos</a>
+               <a href="admin_clientes.html">Clientes</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<marquee class="marquesina" onmouseover="this.stop()" onmouseout="this.start()">
+    ★ GRAN CIERRA PUERTAS: 50% de descuento en trajes de alquiler este fin de semana ★ Calzado para caballero desde S/ 89.90 ★ Botas y tacones para dama con 30% de descuento ★ Outlet y remates de ropa: ultimas unidades ★ Envios a todo Arequipa en 48 horas ★ Av. Ejercito 123, Yanahuara - Arequipa, Peru
+</marquee>
+
+<div class="contenedor">
+    <div class="layout">
+        <main class="contenido-principal">
+            <div class="bloque-audio">
+                <h3>🎵 Disfruta leyendo con nuestra música de ambiente</h3>
+                <audio controls class="audio-pagina">
+                    <source src="audio/musica-ambiente.mp3" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+            </div>
+            <h2>Blog de Vanguardia Moda</h2>
+            <p>Consejos y novedades para elegir mejor tus prendas y accesorios.</p>
+
+            <article class="blog-articulo" id="calzado">
+                <h3>Como elegir el calzado adecuado?</h3>
+                <img src="imagenes/blog-calzado.jpg" alt="Consejos para elegir calzado">
+                <p>Elige tu calzado considerando la ocasion, la comodidad, el tamano y el estilo que deseas proyectar.</p>
+                <button class="boton btn-leer-mas">Leer mas</button>
+                <div class="blog-texto-extra">
+                    <p>Recuerda tambien revisar el material: el cuero dura mas pero necesita cuidado, mientras que el sintetico es mas economico y facil de limpiar. Visita nuestra <a href="atencion_cliente.html#tallas">guia de tallas</a> antes de comprar.</p>
+                </div>
+                <a href="caballero.html" class="boton">Ver catalogo</a>
+            </article>
+
+            <article class="blog-articulo" id="evento">
+                <h3>Ideas para una ocasion especial</h3>
+                <img src="imagenes/blog-evento.jpg" alt="Moda para eventos">
+                <p>Para eventos y celebraciones puedes combinar prendas elegantes con accesorios que complementen tu estilo.</p>
+                <button class="boton btn-leer-mas">Leer mas</button>
+                <div class="blog-texto-extra">
+                    <p>Un cinturon o una cartera de nuestra linea de accesorios puede ser el detalle final perfecto para tu outfit de la ocasion.</p>
+                </div>
+                <a href="dama.html" class="boton">Ver productos</a>
+            </article>
+
+            <article class="blog-articulo" id="disfraces">
+                <h3>Disfraces para fiestas y eventos</h3>
+                <img src="imagenes/blog-disfraces.jpg" alt="Disfraces para eventos">
+                <p>Consulta nuestras alternativas de disfraces y revisa las tallas disponibles antes de realizar tu pedido.</p>
+                <button class="boton btn-leer-mas">Leer mas</button>
+                <div class="blog-texto-extra">
+                    <p>Tambien alquilamos disfraces para obras de teatro escolares; consulta disponibilidad con varios dias de anticipacion.</p>
+                </div>
+                <a href="disfraces.html" class="boton">Ver disfraces</a>
+            </article>
+        </main>
+
+        <aside class="barra-lateral">
+            <h3>Entradas del blog</h3>
+            <ul>
+                <li><a href="#calzado">Consejos de calzado</a></li>
+                <li><a href="#evento">Ideas para eventos</a></li>
+                <li><a href="#disfraces">Disfraces</a></li>
+            </ul>
+            <div class="destacado">
+                <h3>Buscas una oferta?</h3>
+                <a href="outlet.html" class="boton boton-oferta">Ver ofertas</a>
+            </div>
+        </aside>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Vanguardia Moda S.A.C. - Arequipa, Peru. Todos los derechos reservados.</p>
+    <div class="redes-sociales">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+    </div>
+</footer>
+
+<a href="carrito.html" class="boton-carrito" id="btnCarritoFlotante" aria-label="Ir al carrito" title="Ir al carrito">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M3 4h2l2.4 10.2a1 1 0 0 0 1 .8h8.7a1 1 0 0 0 1-.8L20 8H6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg>
+    <span class="contador-carrito vacio" id="contadorCarrito">0</span>
+</a>
+<a href="contacto.html" class="boton-flotante" id="btnAyudaFlotante">Necesitas ayuda?</a>
+
+<script src="js/script.js"></script>
+<script src="js/almacen.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/blog.js"></script>
+</body>
+</html>

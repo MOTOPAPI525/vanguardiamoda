@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guia de tallas, preguntas frecuentes, cambios y devoluciones y libro de reclamaciones de Vanguardia Moda S.A.C.">
+    <meta name="keywords" content="moda, calzado, disfraces, accesorios, Arequipa, Vanguardia Moda">
+    <title>Atencion al Cliente - Vanguardia Moda</title>
+    <link rel="icon" href="iconos/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header>
+    <img src="imagenes/logo-vanguardia.png" alt="Logo de Vanguardia Moda" class="logo">
+    <h1>Vanguardia Moda S.A.C.</h1>
+    <p>Tu estilo, nuestra pasion</p>
+</header>
+
+<nav>
+    <button id="btnMenu" class="menu-toggle">&#9776; Menu</button>
+    <div id="menuLinks" class="menu-links">
+            <a href="index.html">Inicio</a>
+            <a href="dama.html">Damas</a>
+            <a href="caballero.html">Caballeros</a>
+            <a href="disfraces.html">Disfraces</a>
+            <a href="accesorios.html">Accesorios</a>
+            <a href="outlet.html">Outlet</a>
+            <a href="promociones.html">Promociones</a>
+            <a href="blog.html">Blog</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="atencion_cliente.html" class="activo">Atención al cliente</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="carrito.html">Carrito (<span id="contadorMenu" class="contador-menu">0</span>)</a>
+                                    
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle">Administración ▾</a>
+            <div class="dropdown-menu">
+               <a href="admin_productos.html">Productos</a>
+               <a href="admin_pedidos.html">Pedidos</a>
+               <a href="admin_clientes.html">Clientes</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<marquee class="marquesina" onmouseover="this.stop()" onmouseout="this.start()">
+    ★ GRAN CIERRA PUERTAS: 50% de descuento en trajes de alquiler este fin de semana ★ Calzado para caballero desde S/ 89.90 ★ Botas y tacones para dama con 30% de descuento ★ Outlet y remates de ropa: ultimas unidades ★ Envios a todo Arequipa en 48 horas ★ Av. Ejercito 123, Yanahuara - Arequipa, Peru
+</marquee>
+
+<div class="contenedor">
+    <div class="layout">
+        <main class="contenido-principal">
+            <h2>Atención al cliente</h2>
+            <p class="indice-secciones">Ir a:
+                <a href="#tallas">Guía de tallas</a> |
+                <a href="#preguntas">Preguntas frecuentes</a> |
+                <a href="#cambios">Cambios y devoluciones</a> |
+                <a href="#reclamos">Libro de reclamaciones</a>
+            </p>
+
+            <section id="tallas" class="seccion-ancla">
+            <h2>Guia de Equivalencia de Tallas</h2>
+            <p>Utiliza nuestras tablas de medidas para asegurar el ajuste perfecto antes de realizar tu pedido.</p>
+
+            <h3>Calzado para Damas y Caballeros</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Talla Nacional (PE)</th>
+                        <th>Medida en Centimetros (cm)</th>
+                        <th>Equivalencia US</th>
+                        <th>Equivalencia EUR</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>35</td><td>22.5 cm</td><td>5</td><td>36</td></tr>
+                    <tr><td>37</td><td>24.0 cm</td><td>6.5</td><td>38</td></tr>
+                    <tr><td>40</td><td>26.0 cm</td><td>8</td><td>41</td></tr>
+                    <tr><td>42</td><td>27.5 cm</td><td>9.5</td><td>43</td></tr>
+                </tbody>
+            </table>
+
+            <h3>Tallas para Disfraces</h3>
+            <table>
+                <thead>
+                    <tr><th>Talla</th><th>Pecho (cm)</th><th>Cintura (cm)</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>S (Small)</td><td>88 - 92</td><td>76 - 80</td></tr>
+                    <tr><td>M (Medium)</td><td>96 - 100</td><td>84 - 88</td></tr>
+                    <tr><td>L (Large)</td><td>104 - 108</td><td>92 - 96</td></tr>
+                </tbody>
+            </table>
+
+            <div class="calculadora">
+                <h3>Calculadora rapida de tallas (JavaScript)</h3>
+                <p>Ingresa tu talla de Peru (34 a 46) y te mostramos la equivalencia:</p>
+                <label for="inputTallaPeru">Talla Peru:</label>
+                <input type="number" id="inputTallaPeru" placeholder="Ej: 40">
+                <button onclick="calcularTalla()" class="boton">Calcular</button>
+                <p id="resultado-talla"></p>
+            </div>
+            </section>
+
+            <hr>
+
+            <section id="preguntas" class="seccion-ancla">
+            <h2>Preguntas Frecuentes</h2>
+            <p>Haz clic en cada pregunta para ver la respuesta.</p>
+
+            <div class="acordeon-item">
+                <div class="pregunta">Cuanto demora en llegar mi pedido?</div>
+                <div class="respuesta"><p>Dentro de Arequipa capital la entrega demora de 1 a 2 dias habiles. Para provincias puede tomar de 3 a 7 dias habiles.</p></div>
+            </div>
+            <div class="acordeon-item">
+                <div class="pregunta">Puedo pagar contra entrega?</div>
+                <div class="respuesta"><p>Si, aceptamos pago contra entrega dentro de la ciudad de Arequipa. Para otros destinos solicitamos un adelanto.</p></div>
+            </div>
+            <div class="acordeon-item">
+                <div class="pregunta">Los disfraces son para venta o alquiler?</div>
+                <div class="respuesta"><p>Manejamos ambas modalidades. Consulta disponibilidad y precio de alquiler escribiendonos por el <a href="contacto.html">formulario de contacto</a>.</p></div>
+            </div>
+            <div class="acordeon-item">
+                <div class="pregunta">Como se cuales son mis tallas?</div>
+                <div class="respuesta"><p>Revisa la seccion de <a href="#tallas">Guia de tallas</a> de esta pagina: ahi encontraras tablas de equivalencia y una calculadora rapida.</p></div>
+            </div>
+            </section>
+
+            <hr>
+
+            <section id="cambios" class="seccion-ancla">
+            <h2>Politica de Cambios y Devoluciones</h2>
+            <p>En Vanguardia Moda S.A.C. queremos que estes satisfecho con tu compra. Estas son nuestras condiciones:</p>
+            <ul>
+                <li>Hasta 7 dias: cambio de producto o devolucion del dinero.</li>
+                <li>De 8 a 30 dias: solo cambio por otra talla o modelo equivalente.</li>
+                <li>Despues de 30 dias: no se aceptan cambios ni devoluciones.</li>
+                <li>El producto debe estar en su empaque original y sin uso.</li>
+            </ul>
+
+            <div class="verificador">
+                <h3>Verifica si tu compra todavia esta dentro de plazo</h3>
+                <label for="fechaCompra">Fecha en que compraste el producto:</label>
+                <input type="date" id="fechaCompra">
+                <button onclick="verificarPlazoDevolucion()" class="boton">Verificar</button>
+                <div id="resultado-devolucion"></div>
+            </div>
+            </section>
+
+            <hr>
+
+            <section id="reclamos" class="seccion-ancla">
+            <h2>Libro de Reclamaciones Virtual</h2>
+            <p>Conforme a lo establecido en el Codigo de Proteccion y Defensa del Consumidor, contamos con un Libro de Reclamaciones a tu disposicion.</p>
+
+            <form action="#" method="POST" class="formulario-reclamo" onsubmit="return validarFormularioReclamo(event)">
+                <fieldset>
+                    <legend>Datos del Consumidor</legend>
+                    <div class="grupo-formulario">
+                        <label for="nombreReclamo">Nombres y Apellidos:</label>
+                        <input type="text" id="nombreReclamo" name="nombreReclamo" required>
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="dni">DNI / CE:</label>
+                        <input type="number" id="dni" name="dni" required>
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="correoReclamo">Correo Electronico:</label>
+                        <input type="email" id="correoReclamo" name="correoReclamo" required>
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="telefonoReclamo">Telefono:</label>
+                        <input type="tel" id="telefonoReclamo" name="telefonoReclamo" required>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Detalle del Reclamo o Queja</legend>
+                    <div class="grupo-formulario">
+                        <label for="tipo">Tipo:</label>
+                        <select id="tipo" name="tipo" required>
+                            <option value="">Seleccione una opcion</option>
+                            <option value="reclamo">Reclamo (Inconformidad por producto/servicio)</option>
+                            <option value="queja">Queja (Inconformidad por trato o atencion)</option>
+                        </select>
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="detalle">Detalle de lo sucedido:</label>
+                        <textarea id="detalle" name="detalle" rows="5" required></textarea>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="boton boton-enviar">Enviar Reclamo</button>
+            </form>
+            </section>
+        </main>
+
+        <aside class="barra-lateral">
+            <h3>En esta pagina</h3>
+            <ul>
+                <li><a href="#tallas">Guia de tallas</a></li>
+                <li><a href="#preguntas">Preguntas frecuentes</a></li>
+                <li><a href="#cambios">Cambios y devoluciones</a></li>
+                <li><a href="#reclamos">Libro de reclamaciones</a></li>
+            </ul>
+            <h3>Enlaces Utiles</h3>
+            <ul>
+                <li><a href="dama.html">Ver calzado Dama</a></li>
+                <li><a href="caballero.html">Ver calzado Caballero</a></li>
+                <li><a href="disfraces.html">Ver Disfraces</a></li>
+            </ul>
+            <p>Responderemos a tu reclamo en un plazo maximo legal de 15 dias habiles.</p>
+            <div class="destacado">
+                <h3>Ayuda rapida</h3>
+                <p>Si es una consulta de compra, escribenos aqui:</p>
+                <a href="contacto.html" class="boton boton-oferta">Ir a Contacto</a>
+            </div>
+        </aside>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Vanguardia Moda S.A.C. - Arequipa, Peru. Todos los derechos reservados.</p>
+    <div class="redes-sociales">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+    </div>
+</footer>
+
+<a href="carrito.html" class="boton-carrito" id="btnCarritoFlotante" aria-label="Ir al carrito" title="Ir al carrito">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M3 4h2l2.4 10.2a1 1 0 0 0 1 .8h8.7a1 1 0 0 0 1-.8L20 8H6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg>
+    <span class="contador-carrito vacio" id="contadorCarrito">0</span>
+</a>
+<a href="contacto.html" class="boton-flotante" id="btnAyudaFlotante">Necesitas ayuda?</a>
+
+<script src="js/script.js"></script>
+<script src="js/almacen.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/atencion-cliente.js"></script>
+</body>
+</html>

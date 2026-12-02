@@ -1,0 +1,12 @@
+Copia aqui las imagenes de tus entregas anteriores, con estos nombres exactos:
+
+logo-vanguardia.png        portada-moda.jpg
+zapato-oxford.jpg          botin-cuero.jpg
+tacon-elegante.jpg         sandalia-cuero.jpg        botin-casual.jpg
+disfraz-superheroe.jpg     disfraz-pirata.jpg        disfraz-princesa.jpg      disfraz-vampiro.jpg
+cinturon-cuero.jpg         cartera-dama.jpg          bufanda-invierno.jpg
+zapatilla-outlet.jpg
+blog-calzado.jpg           blog-evento.jpg           blog-disfraces.jpg
+
+Los productos nuevos de administracion pueden usar cualquier ruta, por ejemplo imagenes/mi-foto.jpg.
+(Gorro de Lana y Correa para Reloj no tienen imagen; la tabla los muestra sin foto.)

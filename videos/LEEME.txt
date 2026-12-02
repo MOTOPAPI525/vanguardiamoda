@@ -1,0 +1,5 @@
+Copia aqui los videos de tus entregas anteriores, con estos nombres exactos:
+
+video-accesorios.mp4       (accesorios.html)
+video-calzado.mp4          (promociones.html)
+video-disfraces.mp4        (promociones.html)

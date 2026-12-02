@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vanguardia Moda S.A.C. - moda, calzado, disfraces y accesorios en Arequipa">
+    <meta name="keywords" content="moda, calzado, disfraces, accesorios, Arequipa, Vanguardia Moda">
+    <title>Inicio - Vanguardia Moda</title>
+    <link rel="icon" href="iconos/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header>
+    <img src="imagenes/logo-vanguardia.png" alt="Logo de Vanguardia Moda" class="logo">
+    <h1>Vanguardia Moda S.A.C.</h1>
+    <p>Tu estilo, nuestra pasion</p>
+</header>
+
+<nav>
+    <button id="btnMenu" class="menu-toggle">&#9776; Menu</button>
+    <div id="menuLinks" class="menu-links">
+            <a href="index.html" class="activo">Inicio</a>
+            <a href="dama.html">Damas</a>
+            <a href="caballero.html">Caballeros</a>
+            <a href="disfraces.html">Disfraces</a>
+            <a href="accesorios.html">Accesorios</a>
+            <a href="outlet.html">Outlet</a>
+            <a href="promociones.html">Promociones</a>
+            <a href="blog.html">Blog</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="atencion_cliente.html">Atención al cliente</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="carrito.html">Carrito (<span id="contadorMenu" class="contador-menu">0</span>)</a>
+            
+                        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle">Administración ▾</a>
+            <div class="dropdown-menu">
+               <a href="admin_productos.html">Productos</a>
+               <a href="admin_pedidos.html">Pedidos</a>
+               <a href="admin_clientes.html">Clientes</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<marquee class="marquesina" onmouseover="this.stop()" onmouseout="this.start()">
+    ★ GRAN CIERRA PUERTAS: 50% de descuento en trajes de alquiler este fin de semana ★ Calzado para caballero desde S/ 89.90 ★ Botas y tacones para dama con 30% de descuento ★ Outlet y remates de ropa: ultimas unidades ★ Envios a todo Arequipa en 48 horas ★ Av. Ejercito 123, Yanahuara - Arequipa, Peru
+</marquee>
+
+<div class="fondo-modal" id="fondoModal">
+    <div class="ventana-modal">
+        <button class="cerrar-modal" id="cerrarModal">&times;</button>
+        <h2>Bienvenido a Vanguardia Moda</h2>
+        <p>Tenemos descuentos especiales esta semana en calzado y disfraces.</p>
+        <a href="promociones.html" class="boton boton-oferta">Ver Promociones</a>
+    </div>
+</div>
+
+<div class="contenedor">
+    <div class="layout">
+        <main class="contenido-principal">
+            <section class="bienvenida">
+                <h2>Bienvenidos a nuestra tienda virtual</h2>
+                <p>Somos la plataforma lider en Arequipa para la exhibicion de prendas, calzado y vestuario escenico.</p>
+                <img src="imagenes/portada-moda.jpg" alt="Coleccion de moda" class="imagen-principal">
+                <p>Encuentra productos para caballeros, damas, disfraces y accesorios para diferentes ocasiones.</p>
+                <a href="outlet.html" class="boton boton-oferta">Ver ofertas</a>
+                <br>
+                <button onclick="saludarCliente()" class="boton">Hablar con un asesor</button>
+            </section>
+
+            <section class="banner-descuento">
+                <h3>10% de descuento en tu compra</h3>
+                <p>Agrega tus productos al carrito y escribe el codigo <strong>VANGUARDIA</strong>.</p>
+                <a href="carrito.html" class="boton boton-oferta">Ir al carrito</a>
+            </section>
+
+            <section class="buscador-rapido">
+                <h3>Busca rapido por categoria</h3>
+                <select id="selectorCategoria">
+                    <option value="caballero">Caballeros</option>
+                    <option value="dama">Damas</option>
+                    <option value="disfraces">Disfraces</option>
+                    <option value="accesorios">Accesorios</option>
+                    <option value="outlet">Outlet</option>
+                </select>
+                <button onclick="buscarCategoria()" class="boton">Ir</button>
+            </section>
+
+            <section>
+                <h2>Productos destacados</h2>
+                <div class="tarjetas">
+                    <article class="tarjeta">
+                        <img src="imagenes/zapato-oxford.jpg" alt="Zapato Oxford">
+                        <h3>Zapato Oxford</h3>
+                        <p>Modelo formal para caballero.</p>
+                        <p><strong data-precio-codigo="CAB-001">S/. 150.00</strong></p>
+                        <a href="caballero.html" class="boton">Ver producto</a>
+                    </article>
+
+                    <article class="tarjeta">
+                        <img src="imagenes/tacon-elegante.jpg" alt="Tacon elegante">
+                        <h3>Tacon Elegante</h3>
+                        <p>Diseno elegante para dama.</p>
+                        <p><strong data-precio-codigo="DAM-001">S/. 135.00</strong></p>
+                        <a href="dama.html" class="boton">Ver producto</a>
+                    </article>
+
+                    <article class="tarjeta">
+                        <img src="imagenes/disfraz-superheroe.jpg" alt="Disfraz de superheroe">
+                        <h3>Disfraz de Superheroe</h3>
+                        <p>Ideal para eventos y fiestas.</p>
+                        <p><strong data-precio-codigo="DIS-001">S/. 120.00</strong></p>
+                        <a href="disfraces.html" class="boton">Ver producto</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="ubicacion">
+                <h2>Nuestra Ubicacion (Arequipa)</h2>
+                <p>Visitanos o consulta nuestra ubicacion mediante el mapa.</p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15309.284725350918!2d-71.5430335!3d-16.39889!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91424a487785b9b3%3A0xa3c4a612b9942036!2sPlaza%20de%20Armas%20de%20Arequipa!5e0!3m2!1ses-419!2spe!4v1700000000000!5m2!1ses-419!2spe" title="Mapa de ubicacion" allowfullscreen="" loading="lazy"></iframe>
+                <p><a href="https://www.google.com/maps/" target="_blank" rel="noopener" class="boton">Abrir Google Maps</a></p>
+            </section>
+        </main>
+
+        <div class="columna-derecha">
+            <aside class="barra-lateral">
+                <h3>Accesos rapidos</h3>
+                <ul>
+                    <li><a href="caballero.html">Catalogo Caballeros</a></li>
+                    <li><a href="dama.html">Catalogo Damas</a></li>
+                    <li><a href="disfraces.html">Catalogo de Disfraces</a></li>
+                    <li><a href="accesorios.html">Catalogo de Accesorios</a></li>
+                    <li><a href="outlet.html">Zona Outlet</a></li>
+                    <li><a href="blog.html">Consejos de moda</a></li>
+                </ul>
+                <div class="destacado">
+                    <h3>Tienes una consulta?</h3>
+                    <p>Escribenos para separar tu producto.</p>
+                    <a href="contacto.html" class="boton">Comprar ahora</a>
+                </div>
+            </aside>
+
+            <div class="bloque-audio-inicio">
+                <audio id="audioBienvenida" src="audio/bienvenida.mp3" preload="auto"></audio>
+                <button onclick="toggleAudioBienvenida()" id="btnAudioBienvenida" class="boton boton-ancho">
+                    &#128266; Audio de bienvenida
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Vanguardia Moda S.A.C. - Arequipa, Peru. Todos los derechos reservados.</p>
+    <div class="redes-sociales">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+    </div>
+</footer>
+
+<a href="carrito.html" class="boton-carrito" id="btnCarritoFlotante" aria-label="Ir al carrito" title="Ir al carrito">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M3 4h2l2.4 10.2a1 1 0 0 0 1 .8h8.7a1 1 0 0 0 1-.8L20 8H6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg>
+    <span class="contador-carrito vacio" id="contadorCarrito">0</span>
+</a>
+<a href="contacto.html" class="boton-flotante" id="btnAyudaFlotante">Necesitas ayuda?</a>
+
+<script src="js/script.js"></script>
+<script src="js/clases.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/almacen.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/inicio.js"></script>
+</body>
+</html>

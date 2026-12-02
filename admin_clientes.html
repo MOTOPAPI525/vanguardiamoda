@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Administracion interna de Vanguardia Moda S.A.C.">
+    <meta name="keywords" content="moda, calzado, disfraces, accesorios, Arequipa, Vanguardia Moda">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Administracion de Clientes - Vanguardia Moda</title>
+    <link rel="icon" href="iconos/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header>
+    <img src="imagenes/logo-vanguardia.png" alt="Logo de Vanguardia Moda" class="logo">
+    <h1>Vanguardia Moda S.A.C.</h1>
+    <p>Panel de administración</p>
+</header>
+
+<nav>
+    <button id="btnMenu" class="menu-toggle">&#9776; Menu</button>
+    <div id="menuLinks" class="menu-links">
+            <a href="admin_productos.html">Productos e inventario</a>
+            <a href="admin_pedidos.html">Pedidos</a>
+            <a href="admin_clientes.html" class="activo">Clientes</a>
+            <a href="index.html">Volver a la tienda</a>
+    </div>
+</nav>
+
+<div class="contenedor">
+    <main class="contenido-principal contenido-admin">
+        <h2>Administración de clientes</h2>
+        <p class="aviso-admin">Los clientes también se registran solos cuando confirman un pedido en el carrito.</p>
+
+        <section>
+            <h3>Datos del cliente</h3>
+            <form id="formCliente" class="formulario-admin" onsubmit="return false" novalidate>
+                <fieldset>
+                    <legend>Cliente</legend>
+                    <label for="cliNombre">Nombre completo:</label>
+                    <input type="text" id="cliNombre">
+
+                    <label for="cliCorreo">Correo electrónico:</label>
+                    <input type="email" id="cliCorreo">
+
+                    <label for="cliTelefono">Teléfono (9 dígitos):</label>
+                    <input type="tel" id="cliTelefono">
+                </fieldset>
+                <button type="button" id="btnIngresarCliente">Registrar cliente</button>
+                <button type="button" id="btnGuardarCliente" hidden>Guardar cambios</button>
+                <button type="button" id="btnCancelarCliente" hidden>Cancelar edición</button>
+                <p id="mensajeCliente" class="mensaje" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section>
+            <h3>Lista de clientes</h3>
+            <div class="barra-herramientas">
+                <input type="text" id="txtBuscarCliente" placeholder="Buscar por nombre o correo" aria-label="Texto a buscar">
+                <button type="button" id="btnBuscarCliente">Buscar</button>
+                <button type="button" id="btnMostrarClientes">Mostrar todos</button>
+            </div>
+            <p id="mensajeListaClientes" class="mensaje" role="status" aria-live="polite"></p>
+            <div class="tabla-scroll">
+            <table>
+                <thead>
+                    <tr><th>ID</th><th>Nombre</th><th>Correo</th><th>Teléfono</th><th>Registro</th><th>Pedidos</th><th>Acciones</th></tr>
+                </thead>
+                <tbody id="cuerpoClientes"></tbody>
+            </table>
+            </div>
+        </section>
+    </main>
+</div>
+
+<footer>
+    <p>&copy; 2026 Vanguardia Moda S.A.C. - Arequipa, Peru. Todos los derechos reservados.</p>
+    <div class="redes-sociales">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/clases.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/almacen.js"></script>
+<script src="js/admin-clientes.js"></script>
+</body>
+</html>

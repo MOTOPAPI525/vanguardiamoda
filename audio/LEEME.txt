@@ -1,0 +1,5 @@
+Copia aqui los audios de tus entregas anteriores, con estos nombres exactos:
+
+bienvenida.mp3             (index.html - boton "Audio de bienvenida")
+musica-ambiente.mp3        (blog.html - reproductor)
+sonido-notificacion.mp3    (promociones.html - al generar un cupon)
